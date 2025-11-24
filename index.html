@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volante Publica-Web A7</title>
+    <script src="/_sdk/element_sdk.js"></script>
+    <style>
+        body {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 20px;
+            background: #f0f0f0;
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100%;
+        }
+
+        .container {
+            background: white;
+            width: 100%;
+            max-width: 800px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            border-radius: 8px;
+            padding: 30px;
+        }
+
+        h1 {
+            font-size: 2em;
+            margin-bottom: 20px;
+            color: #000;
+            text-align: center;
+        }
+
+        .svg-container {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        svg {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #ddd;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .download-btn {
+            margin-top: 30px;
+            text-align: center;
+        }
+
+        .download-btn button {
+            background: #000;
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            font-size: 1.1em;
+            font-weight: bold;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .download-btn button:hover {
+            background: #333;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        .download-btn button:active {
+            transform: translateY(0);
+        }
+
+        .instructions {
+            margin-top: 20px;
+            padding: 20px;
+            background: #f9f9f9;
+            border-left: 4px solid #000;
+            border-radius: 4px;
+        }
+
+        .instructions h3 {
+            margin-top: 0;
+            font-size: 1.2em;
+        }
+
+        .instructions p {
+            margin: 8px 0;
+            line-height: 1.6;
+        }
+    </style>
+    <style>
+        @view-transition {
+            navigation: auto;
+        }
+    </style>
+    <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+    <script src="https://cdn.tailwindcss.com" type="text/javascript"></script>
+</head>
+
+<body>
+    <div class="container">
+        <div class="svg-container">
+            <svg id="flyerSVG" viewbox="0 0 279.5 396.85"
+                xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><!-- A7 size: 74mm x 105mm = 279.5px x 396.85px at 96 DPI -->
+                <!-- Banner Superior con fondo negro -->
+                <rect x="0" y="0" width="279.5" height="90" fill="#000" />
+                <image xlink:href="imgs/BannerSVGPublicaWebColorSinTXT.png" x="-40" y="-10" width="359.25" height="110" preserveAspectRatio="xMidYMid meet" />
+
+                <!-- Titular Principal -->
+                <text x="139.75" y="110" font-family="Arial, sans-serif"
+                    font-size="16" font-weight="bold" fill="#000" text-anchor="middle">
+                    ¿TENÉS UN NEGOCIO
+                </text>
+                <text x="139.75" y="127" font-family="Arial, sans-serif" font-size="16" font-weight="bold"
+                    fill="#000" text-anchor="middle">
+                    O EMPRENDIMIENTO?
+                </text>
+
+                <!-- Subtítulo con icono centrado -->
+                <g transform="translate(139.75, 143)">
+                    <!-- Icono de megáfono/altavoz -->
+                    <path d="M-95,-5 L-95,5 L-91,5 L-86,10 L-86,-10 L-91,-5 Z M-84,-2.5 Q-82,-2.5 -82,0.5 Q-82,3.5 -84,3.5"
+                          fill="#000" stroke="#000" stroke-width="0.5"/>
+                    <text x="-80" y="4" font-family="Arial, sans-serif" font-size="11"
+                        font-weight="bold" fill="#000" text-anchor="start">
+                        ¡EXPANDITE PUBLICITÁNDOLO!
+                    </text>
+                </g> <!-- Sección Vendedores --> <text x="139.75" y="163" font-family="Arial, sans-serif"
+                    font-size="10" fill="#000" text-anchor="middle">
+                    Creá tu propia tienda online gratis y en minutos:
+                </text> <!-- Beneficios --> <text x="20" y="181" font-family="Arial, sans-serif" font-size="9"
+                    fill="#000">
+                    • Autogestionable
+                </text> <text x="20" y="193" font-family="Arial, sans-serif" font-size="9" fill="#000">
+                    • Listo para compartir en WhatsApp
+                </text> <text x="20" y="205" font-family="Arial, sans-serif" font-size="9" fill="#000">
+                    • Publicidad física por volantes difundiendo la aplicación
+                </text> <text x="20" y="217" font-family="Arial, sans-serif" font-size="9" fill="#000">
+                    • Prueba 7 días GRATIS
+                </text> <text x="20" y="229" font-family="Arial, sans-serif" font-size="9" fill="#000">
+                    • Sin comisiones de ventas
+                </text>
+
+                <!-- Divisor con logo -->
+                <line x1="20" y1="238" x2="110" y2="238" stroke="#000" stroke-width="2" />
+                <image xlink:href="imgs/android-icon-72x72.png" x="123.75" y="222" width="32" height="32" />
+                <line x1="169.5" y1="238" x2="259.5" y2="238" stroke="#000" stroke-width="2" />
+
+                <!-- Sección Público General --> <text x="139.75" y="255" font-family="Arial, sans-serif" font-size="11"
+                    font-weight="bold" fill="#000" text-anchor="middle">
+                    ¿NO TENÉS NEGOCIO NI
+                </text> <text x="139.75" y="268" font-family="Arial, sans-serif" font-size="11" font-weight="bold"
+                    fill="#000" text-anchor="middle">
+                    EMPRENDIMIENTO?
+                </text>
+                <text x="139.75" y="285" font-family="Arial, sans-serif" font-size="9" fill="#000"
+                    text-anchor="middle">
+                    No importa, ingresá a
+                </text>
+
+                <!-- Portal URL con icono de web -->
+                <g>
+                    <!-- Rectángulo de fondo para dar énfasis -->
+                    <rect x="55" y="290" width="170" height="14" fill="#f0f0f0" stroke="#000" stroke-width="0.5" rx="2"/>
+                    <!-- Icono web (globo) -->
+                    <circle cx="63" cy="297" r="4" fill="none" stroke="#000" stroke-width="0.8"/>
+                    <path d="M63,293 L63,301 M59.5,295 Q63,295.8 66.5,295 M59.5,299 Q63,298.2 66.5,299"
+                          stroke="#000" stroke-width="0.6" fill="none"/>
+                    <text x="70" y="301" font-family="Arial, sans-serif" font-size="10" font-weight="bold"
+                        fill="#000" text-anchor="start">
+                        publica-web.com.ar/portal
+                    </text>
+                </g> <text x="139.75" y="316" font-family="Arial, sans-serif" font-size="9" fill="#000"
+                    text-anchor="middle">
+                    y mirá todas las tiendas disponibles para
+                </text> <text x="139.75" y="328" font-family="Arial, sans-serif" font-size="9" fill="#000"
+                    text-anchor="middle">
+                    encontrar ofertas y servicios.
+                </text> <text x="139.75" y="340" font-family="Arial, sans-serif" font-size="9" font-weight="bold"
+                    fill="#000" text-anchor="middle">
+                    ¡No te lo pierdas!
+                </text>
+
+                <!-- Footer Negro -->
+                <rect x="0" y="350" width="279.5" height="46.85" fill="#000" />
+
+                <!-- Información de contacto con iconos agrandados -->
+                <!-- Icono web (globo) -->
+                <circle cx="22" cy="363" r="5" fill="none" stroke="#fff" stroke-width="1"/>
+                <path d="M22,358 L22,368 M18,360.5 Q22,361.5 26,360.5 M18,365.5 Q22,364.5 26,365.5"
+                      stroke="#fff" stroke-width="0.8" fill="none"/>
+                <text x="30" y="367" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#fff">
+                    publica-web.com.ar
+                </text>
+
+                <!-- Icono de WhatsApp con imagen -->
+                <image xlink:href="imgs/WSPicon.png" x="17" y="377" width="10" height="10" preserveAspectRatio="xMidYMid meet" />
+                <text x="30" y="384" font-family="Arial, sans-serif" font-size="10" fill="#fff">
+                    11 5843-0181
+                </text>
+
+                <!-- QR Code -->
+                <image xlink:href="imgs/QRpublicaWeb.png" x="210" y="353" width="65" height="40" preserveAspectRatio="xMidYMid meet" />
+            </svg>
+        </div>
+        
+    </div>
+    <script>
+        const defaultConfig = {
+            main_title: "¿TENÉS UN NEGOCIO O EMPRENDIMIENTO?",
+            subtitle: "→ ¡EXPANDITE PUBLICITÁNDOLO!",
+            intro_text: "Creá tu propia tienda online gratis y en minutos:",
+            secondary_title: "¿NO TENÉS NEGOCIO NI EMPRENDIMIENTO?",
+            call_to_action: "No importa, ingresá a",
+            website: "publica-web.com.ar",
+            portal_url: "→ publica-web.com.ar/portal",
+            whatsapp: "WhatsApp: 11 5843-0181",
+            closing_text: "¡No te lo pierdas!",
+            benefit_1: "• Autogestionable",
+            benefit_2: "• Listo para compartir en WhatsApp",
+            benefit_3: "• Publicidad física por volantes",
+            benefit_4: "• Prueba 7 días GRATIS",
+            benefit_5: "• Sin comisiones de ventas"
+        };
+
+        async function onConfigChange(config) {
+            const svg = document.getElementById('flyerSVG');
+            const texts = svg.querySelectorAll('text');
+
+            // Update main title (split into two lines)
+            const titleParts = (config.main_title || defaultConfig.main_title).split(' O ');
+            texts[1].textContent = titleParts[0] || '¿TENÉS UN NEGOCIO';
+            texts[2].textContent = titleParts[1] ? 'O ' + titleParts[1] : 'O EMPRENDIMIENTO?';
+
+            // Update subtitle
+            texts[3].textContent = config.subtitle || defaultConfig.subtitle;
+
+            // Update intro text
+            texts[4].textContent = config.intro_text || defaultConfig.intro_text;
+
+            // Update benefits
+            texts[5].textContent = config.benefit_1 || defaultConfig.benefit_1;
+            texts[6].textContent = config.benefit_2 || defaultConfig.benefit_2;
+            texts[7].textContent = config.benefit_3 || defaultConfig.benefit_3;
+            texts[8].textContent = config.benefit_4 || defaultConfig.benefit_4;
+            texts[9].textContent = config.benefit_5 || defaultConfig.benefit_5;
+
+            // Update secondary section
+            const secondaryParts = (config.secondary_title || defaultConfig.secondary_title).split(' NI');
+            texts[10].textContent = secondaryParts[0] || '¿NO TENÉS NEGOCIO NI';
+            texts[11].textContent = secondaryParts[1] ? 'NI' + secondaryParts[1] : 'EMPRENDIMIENTO?';
+
+            texts[12].textContent = config.call_to_action || defaultConfig.call_to_action;
+            texts[13].textContent = config.portal_url || defaultConfig.portal_url;
+            texts[14].textContent = 'y mirá todas las tiendas disponibles para';
+            texts[15].textContent = 'encontrar ofertas y servicios.';
+            texts[16].textContent = config.closing_text || defaultConfig.closing_text;
+
+            // Update footer
+            texts[17].textContent = config.website || defaultConfig.website;
+            texts[18].textContent = config.whatsapp || defaultConfig.whatsapp;
+        }
+
+        // Download functionality
+        document.getElementById('downloadBtn').addEventListener('click', function (e) {
+            e.preventDefault();
+            const svg = document.getElementById('flyerSVG');
+            const svgData = new XMLSerializer().serializeToString(svg);
+            const blob = new Blob([svgData], { type: 'image/svg+xml' });
+            const url = URL.createObjectURL(blob);
+            const link = document.createElement('a');
+            link.href = url;
+            link.download = 'volante-publica-web-a7.svg';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            URL.revokeObjectURL(url);
+        });
+
+        // Initialize SDK
+        if (window.elementSdk) {
+            window.elementSdk.init({
+                defaultConfig,
+                onConfigChange,
+                mapToCapabilities: (config) => ({
+                    recolorables: [],
+                    borderables: [],
+                    fontEditable: undefined,
+                    fontSizeable: undefined
+                }),
+                mapToEditPanelValues: (config) => new Map([
+                    ["main_title", config.main_title || defaultConfig.main_title],
+                    ["subtitle", config.subtitle || defaultConfig.subtitle],
+                    ["intro_text", config.intro_text || defaultConfig.intro_text],
+                    ["secondary_title", config.secondary_title || defaultConfig.secondary_title],
+                    ["portal_url", config.portal_url || defaultConfig.portal_url],
+                    ["website", config.website || defaultConfig.website],
+                    ["whatsapp", config.whatsapp || defaultConfig.whatsapp],
+                    ["benefit_1", config.benefit_1 || defaultConfig.benefit_1],
+                    ["benefit_2", config.benefit_2 || defaultConfig.benefit_2],
+                    ["benefit_3", config.benefit_3 || defaultConfig.benefit_3],
+                    ["benefit_4", config.benefit_4 || defaultConfig.benefit_4],
+                    ["benefit_5", config.benefit_5 || defaultConfig.benefit_5]
+                ])
+            });
+        }
+    </script>
+    <script>(function () { function c() { var b = a.contentDocument || a.contentWindow.document; if (b) { var d = b.createElement('script'); d.innerHTML = "window.__CF$cv$params={r:'9a3563b0b063ab37',t:'MTc2Mzk1MDQzMS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);"; b.getElementsByTagName('head')[0].appendChild(d) } } if (document.body) { var a = document.createElement('iframe'); a.height = 1; a.width = 1; a.style.position = 'absolute'; a.style.top = 0; a.style.left = 0; a.style.border = 'none'; a.style.visibility = 'hidden'; document.body.appendChild(a); if ('loading' !== document.readyState) c(); else if (window.addEventListener) document.addEventListener('DOMContentLoaded', c); else { var e = document.onreadystatechange || function () { }; document.onreadystatechange = function (b) { e(b); 'loading' !== document.readyState && (document.onreadystatechange = e, c()) } } } })();</script>
+</body>
+
+</html>
